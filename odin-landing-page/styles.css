@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header {
+  background: #1f2937;
+  color: #e5e7eb;
+  padding: 16px 180px 96px 180px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 128px;
+}
+
+.nav h3 {
+  font-size: 24px;
+  color: #f9faf8;
+}
+
+.body-one {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 48px;
+  gap: 67px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 900;
+  color: #f9faf8;
+  margin-bottom: 12px;
+  line-height: 1.1;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 16px;
+  max-width: 500px;
+}
+
+.placeholder {
+  background: #6d747d;
+  padding: 80px 120px;
+  color: #f9faf8;
+}
+
+.hero-text button {
+  background-color: #3882f6;
+  padding: 9px 36px;
+  color: #f9faf8;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+}
+
+.body-two {
+  margin: 24px 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.body-two h1 {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+  margin-bottom: 24px;
+}
+.body-two-info {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+.body-two .body-two-info .random-info {
+  gap: 18px;
+  padding: 0 24px;
+}
+.body-two-info button {
+  margin-bottom: 10px;
+  height: 150px;
+  width: 150px;
+  border: 4px solid #3882f6;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.body-three {
+  background-color: #e5e7eb;
+  padding: 80px 230px;
+}
+
+.body-three .quote {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.body-three .author {
+  font-weight: 700;
+  font-size: 24px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.body-four {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 72px 180px;
+  padding: 32px 42px;
+  background-color: #3882f6;
+  border-radius: 10px;
+  color: #f9faf8;
+}
+
+.body-four .sign-up {
+  font-weight: 700;
+  color: #f9faf8;
+  border: 2px Solid #f9faf8;
+  background-color: #3882f6;
+  padding: 4px 32px;
+  border-radius: 8px;
+}
+
+.footer {
+  background-color: #1f2937;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 0;
+}

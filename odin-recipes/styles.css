@@ -1,0 +1,13 @@
+* {
+  padding: 0 10px;
+  background-color: rgb(243, 245, 204);
+}
+
+.homepage {
+  list-style-type: square;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
